@@ -1,4 +1,7 @@
 ## Applied Energistics 2
+### Charger
+AECharger(event, input, output) 
+
 ### Inscriber 
 AEInscriber(event, mode, [items], 'result')
 * mode can be either "inscribe" or "press"
