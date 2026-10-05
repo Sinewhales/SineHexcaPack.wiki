@@ -1,5 +1,6 @@
 ### Emendatus Enigmatica Documentation 
-_Use only for custom ores / ore gen!_
+_Only use for custom ores / ore gen!_
+
 -> https://emendatus-enigmatica.gitbook.io/emendatus-enigmatica-v2-wiki
 
 ### Minecraft Default Assets Repository 
